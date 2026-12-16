@@ -30,6 +30,7 @@ func new_game():
 	for breaker in breakers:
 		breaker.queue_free()
 	breakers.clear()
+	generate_breakers()
 	$Santa.reset()
 	
 func _input(event):

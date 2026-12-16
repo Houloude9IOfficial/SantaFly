@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://81jm1s23jrik"]
 
 [ext_resource type="Script" uid="uid://7c7sn6yxtvld" path="res://main.gd" id="1_h2yge"]
-[ext_resource type="Texture2D" uid="uid://bu8o8dwyhf6ns" path="res://bg.png" id="1_ig7tw"]
 [ext_resource type="PackedScene" uid="uid://sekj3folfqli" path="res://bird.tscn" id="2_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://koa4de2wfckg" path="res://breaker.tscn" id="2_lquwl"]
+[ext_resource type="Texture2D" uid="uid://dt5domf6pw77o" path="res://christmasassets/bg.webp" id="3_7mycd"]
 [ext_resource type="PackedScene" uid="uid://0a4oxrk0i64s" path="res://ground.tscn" id="4_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://8rcb1ku8r82x" path="res://game_over.tscn" id="6_7mycd"]
 
@@ -12,7 +12,7 @@ script = ExtResource("1_h2yge")
 breaker_scene = ExtResource("2_lquwl")
 
 [node name="Background" type="Sprite2D" parent="." unique_id=1961438280]
-texture = ExtResource("1_ig7tw")
+texture = ExtResource("3_7mycd")
 offset = Vector2(432, 384)
 
 [node name="Santa" parent="." unique_id=2105377607 instance=ExtResource("2_0xm2m")]

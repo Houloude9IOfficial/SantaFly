@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://8rcb1ku8r82x"]
 
 [ext_resource type="Script" uid="uid://ejroi7u22q8u" path="res://game_over.gd" id="1_yxx3c"]
-[ext_resource type="Texture2D" uid="uid://jlg2jce4eel4" path="res://restart.png" id="2_ccer4"]
+[ext_resource type="Texture2D" uid="uid://b0sbl14bh5cpr" path="res://christmasassets/restart.png" id="2_yxx3c"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7mycd"]
-texture = ExtResource("2_ccer4")
+texture = ExtResource("2_yxx3c")
 
 [node name="GameOver" type="CanvasLayer" unique_id=112632341]
 script = ExtResource("1_yxx3c")

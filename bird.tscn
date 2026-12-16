@@ -1,21 +1,21 @@
 [gd_scene format=3 uid="uid://sekj3folfqli"]
 
 [ext_resource type="Script" uid="uid://uxkreojjh57k" path="res://bird.gd" id="1_cchwj"]
-[ext_resource type="Texture2D" uid="uid://xew2m2ow61k" path="res://bird1.png" id="2_6ljjq"]
-[ext_resource type="Texture2D" uid="uid://cai6t5k8wwtpu" path="res://bird2.png" id="3_axl6x"]
-[ext_resource type="Texture2D" uid="uid://w1meak0c37rn" path="res://bird3.png" id="4_yr30m"]
+[ext_resource type="Texture2D" uid="uid://caomlyhip1tod" path="res://christmasassets/bird1.webp" id="2_cchwj"]
+[ext_resource type="Texture2D" uid="uid://cfqrsbwqt40xe" path="res://christmasassets/bird2.webp" id="3_6ljjq"]
+[ext_resource type="Texture2D" uid="uid://b6pgtbj5yop7b" path="res://christmasassets/bird3.webp" id="4_axl6x"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_owhn0"]
 animations = [{
 "frames": [{
-"duration": 1.0,
-"texture": ExtResource("2_6ljjq")
+"duration": 0.5,
+"texture": ExtResource("2_cchwj")
 }, {
 "duration": 1.0,
-"texture": ExtResource("3_axl6x")
+"texture": ExtResource("3_6ljjq")
 }, {
 "duration": 1.0,
-"texture": ExtResource("4_yr30m")
+"texture": ExtResource("4_axl6x")
 }],
 "loop": 1,
 "name": &"flying",
@@ -32,7 +32,8 @@ script = ExtResource("1_cchwj")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=66692326]
 sprite_frames = SubResource("SpriteFrames_owhn0")
 animation = &"flying"
-frame_progress = 0.302882
+frame_progress = 0.7459332
+speed_scale = 0.55
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1656235940]
 rotation = 1.5707964
