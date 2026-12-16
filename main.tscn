@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://81jm1s23jrik"]
+
+[ext_resource type="Script" uid="uid://7c7sn6yxtvld" path="res://main.gd" id="1_h2yge"]
+[ext_resource type="Texture2D" uid="uid://bu8o8dwyhf6ns" path="res://bg.png" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://sekj3folfqli" path="res://bird.tscn" id="2_0xm2m"]
+
+[node name="Node" type="Node" unique_id=748361967]
+script = ExtResource("1_h2yge")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=1961438280]
+texture = ExtResource("1_ig7tw")
+offset = Vector2(432, 384)
+
+[node name="Santa" parent="." unique_id=2105377607 instance=ExtResource("2_0xm2m")]
+motion_mode = 1

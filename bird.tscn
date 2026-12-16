@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://sekj3folfqli"]
+
+[ext_resource type="Script" uid="uid://uxkreojjh57k" path="res://bird.gd" id="1_cchwj"]
+[ext_resource type="Texture2D" uid="uid://xew2m2ow61k" path="res://bird1.png" id="2_6ljjq"]
+[ext_resource type="Texture2D" uid="uid://cai6t5k8wwtpu" path="res://bird2.png" id="3_axl6x"]
+[ext_resource type="Texture2D" uid="uid://w1meak0c37rn" path="res://bird3.png" id="4_yr30m"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_owhn0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_6ljjq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_axl6x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_yr30m")
+}],
+"loop": 1,
+"name": &"flying",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_crnqq"]
+radius = 18.0
+height = 56.0
+
+[node name="Santa" type="CharacterBody2D" unique_id=2105377607]
+script = ExtResource("1_cchwj")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=66692326]
+sprite_frames = SubResource("SpriteFrames_owhn0")
+animation = &"flying"
+frame_progress = 0.302882
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1656235940]
+rotation = 1.5707964
+shape = SubResource("CapsuleShape2D_crnqq")
