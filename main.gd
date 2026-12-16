@@ -27,8 +27,8 @@ func new_game():
 	scroll = 0
 	$ScoreLabel.text = str(score)
 	$GameOver.hide()
-	breakers.clear()
-	get_tree().call_group("breakers", "queue_free")
+	for breaker in breakers:
+		breaker.queue_free()
 	breakers.clear()
 	$Santa.reset()
 	
