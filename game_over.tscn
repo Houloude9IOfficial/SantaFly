@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://8rcb1ku8r82x"]
+
+[ext_resource type="Script" uid="uid://ejroi7u22q8u" path="res://game_over.gd" id="1_yxx3c"]
+[ext_resource type="Texture2D" uid="uid://jlg2jce4eel4" path="res://restart.png" id="2_ccer4"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_7mycd"]
+texture = ExtResource("2_ccer4")
+
+[node name="GameOver" type="CanvasLayer" unique_id=112632341]
+script = ExtResource("1_yxx3c")
+
+[node name="RestartBTN" type="Button" parent="." unique_id=764449769]
+offset_left = 342.0
+offset_top = 350.0
+offset_right = 442.0
+offset_bottom = 413.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_7mycd")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxTexture_7mycd")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_7mycd")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxTexture_7mycd")
+theme_override_styles/hover = SubResource("StyleBoxTexture_7mycd")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxTexture_7mycd")
+theme_override_styles/hover_pressed = SubResource("StyleBoxTexture_7mycd")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxTexture_7mycd")
+theme_override_styles/disabled = SubResource("StyleBoxTexture_7mycd")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxTexture_7mycd")
+theme_override_styles/focus = SubResource("StyleBoxTexture_7mycd")
+
+[connection signal="pressed" from="RestartBTN" to="." method="_on_restart_btn_pressed"]
